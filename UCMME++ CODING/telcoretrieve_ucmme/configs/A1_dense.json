@@ -1,0 +1,10 @@
+{
+  "experiment_id": "A1_dense",
+  "retrievers": ["dense"],
+  "use_controller": false,
+  "use_reranker": false,
+  "use_compression": false,
+  "query_expansion": false,
+  "fusion_method": "rrf",
+  "confidence_threshold": 0.7
+}

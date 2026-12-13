@@ -1,0 +1,10 @@
+{
+  "experiment_id": "A6_full_ucmme",
+  "retrievers": ["bm25", "dense", "metadata"],
+  "use_controller": true,
+  "use_reranker": true,
+  "use_compression": true,
+  "query_expansion": true,
+  "fusion_method": "rrf",
+  "confidence_threshold": 0.7
+}

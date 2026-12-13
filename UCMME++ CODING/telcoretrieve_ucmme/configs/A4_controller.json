@@ -1,0 +1,10 @@
+{
+  "experiment_id": "A4_controller",
+  "retrievers": ["bm25", "dense", "metadata"],
+  "use_controller": true,
+  "use_reranker": false,
+  "use_compression": false,
+  "query_expansion": false,
+  "fusion_method": "rrf",
+  "confidence_threshold": 0.7
+}
